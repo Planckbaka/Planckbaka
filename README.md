@@ -1,59 +1,43 @@
-# Wayne Aki (Planckbaka) 👋
+# Wayne Aki
 
-> Backend Engineer specializing in high-performance **Go/Python Cloud Services** and **AI Systems Engineering**. Practicing Clean Architecture and Domain-Driven Design (DDD) to bridge high-throughput server systems with next-generation AI agent runtimes.
+**Go backend engineer · AI developer tools**
 
-[Planck's Space (Blog)](https://high-end-portfolio.1229773363.workers.dev/)  •  [akiwayne24@gmail.com](mailto:akiwayne24@gmail.com)  •  Shanghai, China
+I build backend services and developer tools in Go. My current focus is coding-agent runtimes: tool execution, persistent sessions, and protocol compatibility. I also work with Python and am learning about model serving and inference performance.
 
-<hr style="border:0; border-top:1px solid #eaecef; margin: 24px 0;" />
+[中文](README.zh-CN.md) · [Blog](https://high-end-portfolio.1229773363.workers.dev/) · [Email](mailto:akiwayne24@gmail.com) · Shanghai, China
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr valign="top">
-<!-- Left Column: Systems Profile & Go Ecosystem (48% Width) -->
-<td width="48%">
-<h3>🎓 Profile & Philosophy</h3>
-<p>I am a backend systems engineer committed to rigorous software craftsmanship. I believe in well-defined boundaries, highly testable decoupled systems, and building robust middleware solutions. Currently actively deep-diving into the intersection of distributed backends and LLM inference runtimes.</p>
+## Building: pi-go
 
-<h3>💻 Core Systems & Cloud Native</h3>
-<ul>
-<li><strong>Go Systems:</strong> Gin • gRPC • Protobuf • Clean Architecture • Domain-Driven Design (DDD)</li>
-<li><strong>Data & Messaging:</strong> PostgreSQL • Redis • Kafka • SQLite</li>
-<li><strong>Platform:</strong> Kubernetes • Docker • AWS • Linux Systems</li>
-<li><strong>AI & Agent Engineering:</strong> PyTorch • vLLM • Triton Inference Server • LangGraph</li>
-</ul>
+A Go port of [pi](https://github.com/earendil-works/pi-mono), a terminal coding-agent harness. The goal is to preserve upstream behavior while providing Go interfaces for agent workflows and sessions.
 
-<h3>👥 Open Source & Community</h3>
-<p>Active contributor and member in the high-performance Go web ecosystem:</p>
-<ul>
-<li><strong><a href="https://github.com/gin-gonic/gin" target="_blank">gin-gonic/gin</a></strong>: Active user and contributor to the ecosystem of the most widely used high-performance HTTP web framework in the Go language.</li>
-<li><strong><a href="https://github.com/gin-gonic/website" target="_blank">gin-gonic/website</a></strong>: Helping shape the official documentations, guides, and tutorials for the Gin framework globally.</li>
-</ul>
-</td>
+- **Agent runtime:** CLI entry points and an agent/tool loop for coding workflows.
+- **Session lifecycle:** persistent session trees, continuation, and HTML export.
+- **Protocol interfaces:** Go clients for JSONL RPC and the CBOR session protocol.
+- **Compatibility work:** offline regression fixtures and a ledger of supported behavior and known differences.
 
-<!-- Spacing Column (4% Width) -->
-<td width="4%"></td>
+**In development · private source repository.** Extensions, package management, parts of the terminal UI, and cloud authentication remain incomplete. Offline tests do not establish live-provider reliability.
 
-<!-- Right Column: Flagship AI Work & Blog (48% Width) -->
-<td width="48%">
-<h3>🌟 Featured Systems</h3>
-<p><strong><a href="https://github.com/Planckbaka/iroha-code" target="_blank">iroha-code</a></strong></p>
-<p>A high-performance, local-first coding assistant CLI engineered in Go. It converges on a host-driven, Claude Code-style single-agent human-in-the-loop runtime loop:</p>
-<ul>
-<li><strong>Secure Execution:</strong> Multi-layered security with active <code>allow / ask / deny</code> permission gates governing all local tool calls.</li>
-<li><strong>Native Tooling:</strong> Deep integration of filesystem operations (Read, Write, Glob, Grep) and Bash subprocess execution under strict workspace boundaries.</li>
-<li><strong>Persistence Engine:</strong> Session snapshotting saved in <code>~/.iroha/sessions</code> supporting robust run recovery and <code>resume</code> workflows.</li>
-</ul>
+[Read the project overview →](docs/pi-go.md)
 
-<h3>✍️ Personal Space & Blog</h3>
-<p><strong><a href="https://high-end-portfolio.1229773363.workers.dev/" target="_blank">Planck's Space</a></strong></p>
-<p>My digital garden and landing page. I share high-density technical deep-dives covering systems performance tuning, Go concurrency models, Kubernetes networking, and practical Agent engineering.</p>
-</td>
-</tr>
-</table>
+## Selected open-source contributions
 
-<hr style="border:0; border-top:1px solid #eaecef; margin: 24px 0;" />
+Three merged contributions to the Gin ecosystem:
 
-<h3>📈 GitHub Footprint</h3>
-<ul>
-<li><strong>Core Focus:</strong> Go Backend Engineering • Distributed Systems • AI Systems</li>
-<li><strong>Ecosystem:</strong> Active contributor to the Gin web framework and Gin website repositories. Committed to open-source systems safety.</li>
-</ul>
+- **[Gin #4453 — integration-test reliability](https://github.com/gin-gonic/gin/pull/4453)**<br>
+  Replaced fixed startup sleeps with server-readiness checks using exponential backoff, and added tests for rebuilding the 404 middleware chain.
+- **[Gin website #363 — upload example consistency](https://github.com/gin-gonic/website/pull/363)**<br>
+  Updated the Chinese single-file upload example to pass its declared destination variable to `SaveUploadedFile`.
+- **[Gin website #359 — Chinese encoding documentation](https://github.com/gin-gonic/website/pull/359)**<br>
+  Translated the encoding guide, covering JSON library options, build tags, and CPU requirements.
+
+## Engineering focus
+
+**Go backends:** API design, concurrency, cancellation, and testable service boundaries.<br>
+**AI developer tools:** tool execution, session management, and failure handling.<br>
+**Currently learning:** model serving, latency/throughput measurement, and memory tradeoffs.
+
+I value explicit design tradeoffs, reproducible tests, and documentation that makes a project easier to understand and run.
+
+## Connect
+
+I write engineering notes at [Planck's Space](https://high-end-portfolio.1229773363.workers.dev/). For Go backend work, AI developer tools, or open-source collaboration: [akiwayne24@gmail.com](mailto:akiwayne24@gmail.com).
