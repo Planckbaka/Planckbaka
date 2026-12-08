@@ -4,7 +4,7 @@
 
 I build backend services and developer tools in Go. Public work leads with [iroha-code](https://github.com/Planckbaka/iroha-code), a terminal AI-agent CLI. I also use Python and am learning model serving and inference performance.
 
-[中文](README.zh-CN.md) · [Blog](https://high-end-portfolio.vercel.app) · [Email](mailto:akiwayne24@gmail.com) · Shanghai, China
+[中文](README.zh-CN.md) · [Blog](https://high-end-portfolio.1229773363.workers.dev) · [Email](mailto:akiwayne24@gmail.com) · Shanghai, China
 
 ## iroha-code
 
@@ -35,4 +35,4 @@ Merged pull requests:
 
 ## Connect
 
-Engineering notes: [Planck's Space](https://high-end-portfolio.vercel.app). Go backends, AI developer tools, or open source: [akiwayne24@gmail.com](mailto:akiwayne24@gmail.com).
+Engineering notes: [Planck's Space](https://high-end-portfolio.1229773363.workers.dev). Go backends, AI developer tools, or open source: [akiwayne24@gmail.com](mailto:akiwayne24@gmail.com).

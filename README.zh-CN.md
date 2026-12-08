@@ -4,7 +4,7 @@
 
 我使用 Go 构建后端服务和开发工具。公开工作以 [iroha-code](https://github.com/Planckbaka/iroha-code) 为主：一个终端里的 AI Agent CLI。我也使用 Python，并在学习模型服务和推理性能分析。
 
-[English](README.md) · [博客](https://high-end-portfolio.vercel.app) · [邮箱](mailto:akiwayne24@gmail.com) · 中国上海
+[English](README.md) · [博客](https://high-end-portfolio.1229773363.workers.dev) · [邮箱](mailto:akiwayne24@gmail.com) · 中国上海
 
 ## iroha-code
 
@@ -35,4 +35,4 @@
 
 ## 联系
 
-工程笔记：[Planck's Space](https://high-end-portfolio.vercel.app)。欢迎交流 Go 后端、AI 开发工具和开源协作：[akiwayne24@gmail.com](mailto:akiwayne24@gmail.com)。
+工程笔记：[Planck's Space](https://high-end-portfolio.1229773363.workers.dev)。欢迎交流 Go 后端、AI 开发工具和开源协作：[akiwayne24@gmail.com](mailto:akiwayne24@gmail.com)。
