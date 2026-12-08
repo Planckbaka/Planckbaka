@@ -2,9 +2,11 @@
 
 [Back to profile](../README.md) · [返回中文主页](../README.zh-CN.md)
 
+**Status:** private work in progress. The source stays private. This page is a scope note, not a public release.
+
 **Go · Coding agents · Session management · Protocol compatibility**
 
-pi-go is my Go port of [pi](https://github.com/earendil-works/pi-mono), a terminal coding-agent harness. The source repository is currently private; this page is a public summary of the project's scope and engineering focus.
+pi-go is my private Go port of [pi](https://github.com/earendil-works/pi-mono), a terminal coding-agent harness. The source repository stays private; this page only records scope and engineering focus.
 
 ## Purpose
 
