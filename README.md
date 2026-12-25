@@ -21,6 +21,12 @@ go install github.com/Planckbaka/iroha-code/cmd/iroha@latest
 
 macOS and Linux archives are on the [v0.1.0 release page](https://github.com/Planckbaka/iroha-code/releases/tag/v0.1.0).
 
+The v0.1.0 archives and `go install …@latest` predate `--print` and other capabilities that landed on `main` after that tag, including `iroha marketplace`, in-session `/model <name>`, `iroha version`, and `iroha update`. Until the next release, build `main` with `@main` for those:
+
+```bash
+go install github.com/Planckbaka/iroha-code/cmd/iroha@main
+```
+
 ## Other public work
 
 - **[dsh-plugin-github-workflows](https://github.com/Planckbaka/dsh-plugin-github-workflows)** — zero-dependency GitHub workflows for DeepSeek Harness, built on the GitHub CLI. Typed tools, argv-based commands, and confirmation gates for destructive actions.
