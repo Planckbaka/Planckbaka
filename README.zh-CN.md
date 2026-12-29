@@ -19,13 +19,9 @@
 go install github.com/Planckbaka/iroha-code/cmd/iroha@latest
 ```
 
-macOS 与 Linux 安装包见 [v0.1.0 发布页](https://github.com/Planckbaka/iroha-code/releases/tag/v0.1.0)。
+macOS 与 Linux 安装包见 [v0.2.0 发布页](https://github.com/Planckbaka/iroha-code/releases/tag/v0.2.0)。
 
-v0.1.0 安装包和 `go install …@latest` 早于 `--print`，也早于该 tag 之后进入 `main` 的其他能力，包括 `iroha marketplace`、会话内 `/model <name>`、`iroha version` 和 `iroha update`。在下一个版本发布前，可用 `@main` 构建：
-
-```bash
-go install github.com/Planckbaka/iroha-code/cmd/iroha@main
-```
+`go install …@latest` 和 v0.2.0 安装包包含 `--print`、`iroha marketplace`、会话内 `/model <name>`、`iroha version` 和 `iroha update`。
 
 ## 其他公开工作
 
