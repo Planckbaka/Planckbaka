@@ -19,13 +19,9 @@ I build backend services and developer tools in Go. Public work leads with [iroh
 go install github.com/Planckbaka/iroha-code/cmd/iroha@latest
 ```
 
-macOS and Linux archives are on the [v0.1.0 release page](https://github.com/Planckbaka/iroha-code/releases/tag/v0.1.0).
+macOS and Linux archives are on the [v0.2.0 release page](https://github.com/Planckbaka/iroha-code/releases/tag/v0.2.0).
 
-The v0.1.0 archives and `go install …@latest` predate `--print` and other capabilities that landed on `main` after that tag, including `iroha marketplace`, in-session `/model <name>`, `iroha version`, and `iroha update`. Until the next release, build `main` with `@main` for those:
-
-```bash
-go install github.com/Planckbaka/iroha-code/cmd/iroha@main
-```
+`go install …@latest` and the v0.2.0 archives include `--print`, `iroha marketplace`, in-session `/model <name>`, `iroha version`, and `iroha update`.
 
 ## Other public work
 
