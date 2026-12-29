@@ -6,7 +6,7 @@
 
 **Go · Coding agents · Session management · Protocol compatibility**
 
-pi-go is my private Go port of [pi](https://github.com/earendil-works/pi-mono), a terminal coding-agent harness. The source repository stays private; this page only records scope and engineering focus.
+pi-go is my private Go port of [pi](https://github.com/earendil-works/pi), a terminal coding-agent harness. The source repository stays private; this page only records scope and engineering focus.
 
 ## Purpose
 

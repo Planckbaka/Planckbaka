@@ -21,6 +21,12 @@ go install github.com/Planckbaka/iroha-code/cmd/iroha@latest
 
 macOS 与 Linux 安装包见 [v0.1.0 发布页](https://github.com/Planckbaka/iroha-code/releases/tag/v0.1.0)。
 
+v0.1.0 安装包和 `go install …@latest` 早于 `--print`，也早于该 tag 之后进入 `main` 的其他能力，包括 `iroha marketplace`、会话内 `/model <name>`、`iroha version` 和 `iroha update`。在下一个版本发布前，可用 `@main` 构建：
+
+```bash
+go install github.com/Planckbaka/iroha-code/cmd/iroha@main
+```
+
 ## 其他公开工作
 
 - **[dsh-plugin-github-workflows](https://github.com/Planckbaka/dsh-plugin-github-workflows)** — 基于 GitHub CLI、零依赖的 DeepSeek Harness GitHub 工作流插件。类型化工具、按 argv 构造命令，破坏性操作需要确认。
